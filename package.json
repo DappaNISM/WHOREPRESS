@@ -1,0 +1,37 @@
+{
+  "name": "whorepress",
+  "version": "1.0.11",
+  "main": "dist/main.js",
+  "bin": {
+    "whorepress": "./dist/main.js"
+  },
+  "scripts": {
+    "start": "tsc && node dist/main.js",
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "async-mutex": "^0.5.0",
+    "axios": "^1.7.2",
+    "axios-cookiejar-support": "^5.0.2",
+    "blessed": "^0.1.81",
+    "colors": "^1.4.0",
+    "npm-check-updates": "^16.14.20",
+    "semaphore": "^1.1.0",
+    "tough-cookie": "^4.1.4",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "@types/blessed": "^0.1.25",
+    "@types/colors": "^1.2.1",
+    "@types/node": "^20.14.10",
+    "@types/semaphore": "^1.1.4",
+    "@types/tough-cookie": "^4.0.5",
+    "@types/yargs": "^17.0.32",
+    "typescript": "^5.5.3"
+  }
+}
